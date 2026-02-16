@@ -1,34 +1,59 @@
 :root {
-    --primary-color: #00d4ff;
-    --secondary-color: #0099ff;
-    --accent-color: #00ffaa;
-    --text-primary: #ffffff;
-    --text-secondary: #b0b0b0;
-    --bg-primary: #0a0e27;
-    --bg-secondary: #151932;
-    --bg-card: rgba(255, 255, 255, 0.05);
-    --border-color: rgba(255, 255, 255, 0.1);
-    --shadow-color: rgba(0, 212, 255, 0.3);
-    --gradient-1: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
-    --gradient-2: linear-gradient(135deg, #0099ff 0%, #00ffaa 100%);
-    --glass-bg: rgba(255, 255, 255, 0.05);
-    --glass-border: rgba(255, 255, 255, 0.1);
+    --primary-color: #D6BFAF;      /* warm beige highlight */
+  --secondary-color: #B89B8A;    /* soft mocha */
+
+  --accent-color: #E7D7C9;       /* light beige accent */
+
+  --text-primary: #F5F3F1;       /* warm off-white */
+  --text-secondary: #C7C1BC;     /* muted beige-grey */
+
+  --bg-primary: #161210;         /* deep mocha black */
+  --bg-secondary: #1F1A17;       /* coffee brown */
+
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(214, 191, 175, 0.18);
+  --shadow-color: rgba(214, 191, 175, 0.30);
+
+  --gradient-1: linear-gradient(
+    135deg,
+    #B89B8A 0%,
+    #D6BFAF 100%
+  );
+
+  --gradient-2: linear-gradient(
+    135deg,
+    #E7D7C9 0%,
+    #B89B8A 100%
+  );
+
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.14)
 }
 
 [data-theme="light"] {
-    --primary-color: #0099ff;
-    --secondary-color: #00d4ff;
-    --accent-color: #00cc88;
-    --text-primary: #1a1a1a;
-    --text-secondary: #666666;
-    --bg-primary: #f5f7fa;
-    --bg-secondary: #ffffff;
-    --bg-card: rgba(255, 255, 255, 0.8);
-    --border-color: rgba(0, 0, 0, 0.1);
-    --shadow-color: rgba(0, 153, 255, 0.2);
-    --glass-bg: rgba(255, 255, 255, 0.7);
-    --glass-border: rgba(0, 0, 0, 0.1);
+  /* Colors */
+  --primary-color: #5A4636;      /* mocha brown */
+  --secondary-color: #8B6F5A;    /* soft coffee */
+  --accent-color: #C8A97E;       /* warm caramel */
+
+  /* Text */
+  --text-primary: #2B1E16;       /* dark brown (VERY IMPORTANT FIX) */
+  --text-secondary: #5A4636;
+
+  /* Backgrounds */
+  --bg-primary: #F3ECE6;         /* warm beige (not too light) */
+  --bg-secondary: #EADFD6;
+  --bg-card: rgba(255, 255, 255, 0.6);
+
+  /* UI */
+  --border-color: rgba(90, 70, 54, 0.25);
+  --shadow-color: rgba(90, 70, 54, 0.2);
+
+  /* Glass */
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(90, 70, 54, 0.25);
 }
+   
 
 * {
     margin: 0;
@@ -483,6 +508,7 @@ body {
     background: var(--gradient-1);
     border-radius: 50%;
     animation: pulse 3s ease-in-out infinite;
+    background-image: url(../images/p4.jpg)
 }
 
 @keyframes pulse {
