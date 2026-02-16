@@ -291,3 +291,7 @@ MIT License - Feel free to use this project for your own portfolio!
 ---
 
 **Made with JavaScript, creativity, and attention to detail.**
+#   p a r i -  
+ #   p a r i -  
+ #   p a r i -  
+ 
